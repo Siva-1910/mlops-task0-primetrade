@@ -1,0 +1,10 @@
+2026-07-03 10:49:24,285 [INFO] Job start
+2026-07-03 10:49:24,288 [INFO] Config loaded and validated: seed=42, window=5, version=v1
+2026-07-03 10:49:24,288 [INFO] Random seed set to 42
+2026-07-03 10:49:24,326 [INFO] Rows loaded: 10000
+2026-07-03 10:49:24,327 [INFO] Computing rolling mean on close with window=5
+2026-07-03 10:49:24,329 [INFO] Generating binary signal, 1 if close > rolling_mean else 0
+2026-07-03 10:49:24,331 [INFO] Excluding first 4 row(s) with insufficient window history from signal_rate calculation
+2026-07-03 10:49:24,332 [INFO] Metrics summary: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4991, 'latency_ms': 47, 'seed': 42, 'status': 'success'}
+2026-07-03 10:49:24,333 [INFO] Metrics written to metrics.json: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4991, 'latency_ms': 47, 'seed': 42, 'status': 'success'}
+2026-07-03 10:49:24,333 [INFO] Job end: status=success
